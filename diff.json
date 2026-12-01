@@ -1,7 +1,13 @@
 {
-  "checked_at": "2026-11-29T14:38:16.475827-07:00",
+  "checked_at": "2026-11-30T21:35:28.794056-07:00",
   "new_or_changed": [],
-  "removed": [],
+  "removed": [
+    {
+      "tuesday_date": "2026-12-08",
+      "movie": "Violent Night 2",
+      "time": "9:50 PM"
+    }
+  ],
   "renamed": [],
   "now_on_sale": [],
   "no_longer_on_sale": []

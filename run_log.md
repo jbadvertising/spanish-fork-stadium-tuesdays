@@ -269,3 +269,6 @@
 2026-11-29T14:41:04.464840-07:00 | posters | corrected You Can See Everything
 2026-11-29T14:41:04.468500-07:00 | ok | 13 Tuesdays | 62 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-11-29T14:41:04.468562-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-11-30T21:38:21.589144-07:00 | ntfy | sent (HTTP 200)
+2026-11-30T21:38:21.590225-07:00 | ok | 13 Tuesdays | 61 showtimes | +0 -1 ~0 vs notified | errors=0
+2026-11-30T21:38:21.590296-07:00 | gist | skipped on GitHub Actions (board reads repo file)
