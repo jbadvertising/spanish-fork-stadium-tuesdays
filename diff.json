@@ -1,13 +1,28 @@
 {
-  "checked_at": "2026-11-30T21:35:28.794056-07:00",
-  "new_or_changed": [],
-  "removed": [
+  "checked_at": "2026-12-02T05:22:01.183224-07:00",
+  "new_or_changed": [
+    {
+      "tuesday_date": "2026-12-08",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "time": "3:10 PM"
+    },
+    {
+      "tuesday_date": "2026-12-08",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "time": "6:50 PM"
+    },
+    {
+      "tuesday_date": "2026-12-08",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "time": "9:50 PM"
+    },
     {
       "tuesday_date": "2026-12-08",
       "movie": "Violent Night 2",
-      "time": "9:50 PM"
+      "time": "10:30 PM"
     }
   ],
+  "removed": [],
   "renamed": [],
   "now_on_sale": [],
   "no_longer_on_sale": []

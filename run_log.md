@@ -272,3 +272,7 @@
 2026-11-30T21:38:21.589144-07:00 | ntfy | sent (HTTP 200)
 2026-11-30T21:38:21.590225-07:00 | ok | 13 Tuesdays | 61 showtimes | +0 -1 ~0 vs notified | errors=0
 2026-11-30T21:38:21.590296-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-02T05:24:49.785188-07:00 | posters | corrected Violent Night 2
+2026-12-02T05:24:50.388608-07:00 | ntfy | sent (HTTP 200)
+2026-12-02T05:24:50.389547-07:00 | ok | 13 Tuesdays | 65 showtimes | +4 -0 ~0 vs notified | errors=0
+2026-12-02T05:24:50.389595-07:00 | gist | skipped on GitHub Actions (board reads repo file)
