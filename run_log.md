@@ -276,3 +276,6 @@
 2026-12-02T05:24:50.388608-07:00 | ntfy | sent (HTTP 200)
 2026-12-02T05:24:50.389547-07:00 | ok | 13 Tuesdays | 65 showtimes | +4 -0 ~0 vs notified | errors=0
 2026-12-02T05:24:50.389595-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-03T09:27:45.947836-07:00 | posters | corrected Avengers: Doomsday
+2026-12-03T09:27:47.262335-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-03T09:27:47.262386-07:00 | gist | skipped on GitHub Actions (board reads repo file)
