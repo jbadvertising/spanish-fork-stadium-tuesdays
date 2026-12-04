@@ -1,7 +1,7 @@
 {
   "theater": "Cinemark Spanish Fork and XD",
   "theater_id": "1153",
-  "checked_at": "2026-12-03T09:24:54.814362-07:00",
+  "checked_at": "2026-12-04T14:55:02.739645-07:00",
   "filter": "Tuesdays, strictly after 3:00 PM, Cinemark XD (auditoriums 10/11), no 3D",
   "tuesdays": [
     {
@@ -365,7 +365,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-04T13:43:10.527987-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg"
         },
         {
           "movie": "The Cat in the Hat",
@@ -383,7 +383,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-04T13:43:10.527987-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg"
         },
         {
           "movie": "The Cat in the Hat",
@@ -410,7 +410,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-10T13:44:53.810569-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg"
         }
       ],
       "count": 6
@@ -518,7 +518,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-08T11:44:10.139213-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
         },
         {
           "movie": "The Hunger Games: Sunrise on the Reaping",
@@ -536,7 +536,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-08T11:44:10.139213-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
         },
         {
           "movie": "The Hunger Games: Sunrise on the Reaping",
@@ -554,7 +554,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-12-02T05:22:01.183224-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
         }
       ],
       "count": 6

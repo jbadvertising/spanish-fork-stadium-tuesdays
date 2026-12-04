@@ -279,3 +279,7 @@
 2026-12-03T09:27:45.947836-07:00 | posters | corrected Avengers: Doomsday
 2026-12-03T09:27:47.262335-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-03T09:27:47.262386-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-04T14:57:55.804152-07:00 | posters | corrected Ebenezer
+2026-12-04T14:57:56.464909-07:00 | posters | corrected Violent Night 2
+2026-12-04T14:57:56.659125-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-04T14:57:56.659200-07:00 | gist | skipped on GitHub Actions (board reads repo file)
