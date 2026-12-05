@@ -283,3 +283,7 @@
 2026-12-04T14:57:56.464909-07:00 | posters | corrected Violent Night 2
 2026-12-04T14:57:56.659125-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-04T14:57:56.659200-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-05T14:52:44.853145-07:00 | posters | corrected Dune: Part Three
+2026-12-05T14:52:44.881039-07:00 | posters | corrected Dune: Part Three Insider Screenings
+2026-12-05T14:52:46.214521-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-05T14:52:46.214578-07:00 | gist | skipped on GitHub Actions (board reads repo file)
