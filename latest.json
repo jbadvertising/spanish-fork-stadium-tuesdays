@@ -1,7 +1,7 @@
 {
   "theater": "Cinemark Spanish Fork and XD",
   "theater_id": "1153",
-  "checked_at": "2026-12-06T14:43:58.958271-07:00",
+  "checked_at": "2026-12-07T20:26:21.673509-07:00",
   "filter": "Tuesdays, strictly after 3:00 PM, Cinemark XD (auditoriums 10/11), no 3D",
   "tuesdays": [
     {
@@ -518,7 +518,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-08T11:44:10.139213-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
         },
         {
           "movie": "The Hunger Games: Sunrise on the Reaping",
@@ -536,7 +536,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-11-08T11:44:10.139213-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
         },
         {
           "movie": "The Hunger Games: Sunrise on the Reaping",
@@ -554,7 +554,7 @@
           "sale_status": "on_sale",
           "auditorium": "10/11",
           "first_seen": "2026-12-02T05:22:01.183224-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
+          "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
         }
       ],
       "count": 6
