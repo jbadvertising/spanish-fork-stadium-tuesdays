@@ -1,7 +1,7 @@
 {
   "theater": "Cinemark Spanish Fork and XD",
   "theater_id": "1153",
-  "checked_at": "2026-12-07T20:26:21.673509-07:00",
+  "checked_at": "2026-12-08T17:36:34.605433-07:00",
   "filter": "Tuesdays, strictly after 3:00 PM, Cinemark XD (auditoriums 10/11), no 3D",
   "tuesdays": [
     {
@@ -504,24 +504,6 @@
       "showtimes": [
         {
           "movie": "The Hunger Games: Sunrise on the Reaping",
-          "time": "3:10 PM",
-          "iso": "2026-12-08T15:10:00-07:00",
-          "sale_status": "on_sale",
-          "auditorium": "10/11",
-          "first_seen": "2026-12-02T05:22:01.183224-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
-        },
-        {
-          "movie": "Violent Night 2",
-          "time": "4:10 PM",
-          "iso": "2026-12-08T16:10:00-07:00",
-          "sale_status": "on_sale",
-          "auditorium": "10/11",
-          "first_seen": "2026-11-08T11:44:10.139213-07:00",
-          "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
-        },
-        {
-          "movie": "The Hunger Games: Sunrise on the Reaping",
           "time": "6:50 PM",
           "iso": "2026-12-08T18:50:00-07:00",
           "sale_status": "on_sale",
@@ -557,11 +539,20 @@
           "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg"
         }
       ],
-      "count": 6
+      "count": 4
     },
     {
       "tuesday_date": "2026-12-15",
       "showtimes": [
+        {
+          "movie": "Zero A.D.: The Birth of Christ",
+          "time": "3:40 PM",
+          "iso": "2026-12-15T15:40:00-07:00",
+          "sale_status": "on_sale",
+          "auditorium": "10/11",
+          "first_seen": "2026-12-08T17:36:34.605433-07:00",
+          "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+        },
         {
           "movie": "Dune: Part Three Insider Screenings",
           "time": "6:00 PM",
@@ -570,6 +561,24 @@
           "auditorium": "10/11",
           "first_seen": "2026-09-27T23:35:21.830782-06:00",
           "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
+        },
+        {
+          "movie": "Zero A.D.: The Birth of Christ",
+          "time": "6:30 PM",
+          "iso": "2026-12-15T18:30:00-07:00",
+          "sale_status": "on_sale",
+          "auditorium": "10/11",
+          "first_seen": "2026-12-08T17:36:34.605433-07:00",
+          "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+        },
+        {
+          "movie": "The Hunger Games: Sunrise on the Reaping",
+          "time": "9:20 PM",
+          "iso": "2026-12-15T21:20:00-07:00",
+          "sale_status": "on_sale",
+          "auditorium": "10/11",
+          "first_seen": "2026-12-08T17:36:34.605433-07:00",
+          "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
         },
         {
           "movie": "Dune: Part Three Insider Screenings",
@@ -581,7 +590,7 @@
           "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
         }
       ],
-      "count": 2
+      "count": 5
     },
     {
       "tuesday_date": "2026-12-22",
@@ -669,6 +678,6 @@
     }
   ],
   "total_tuesdays": 13,
-  "total_showtimes": 65,
+  "total_showtimes": 66,
   "errors": []
 }

@@ -295,3 +295,7 @@
 2026-12-07T20:29:15.967410-07:00 | posters | corrected Violent Night 2
 2026-12-07T20:29:16.030651-07:00 | ok | 13 Tuesdays | 65 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-07T20:29:16.030707-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-08T17:39:33.556383-07:00 | posters | backfilled Zero A.D.: The Birth of Christ
+2026-12-08T17:39:33.657251-07:00 | ntfy | sent (HTTP 200)
+2026-12-08T17:39:33.658053-07:00 | ok | 13 Tuesdays | 66 showtimes | +3 -2 ~0 vs notified | errors=0
+2026-12-08T17:39:33.658094-07:00 | gist | skipped on GitHub Actions (board reads repo file)
