@@ -1,34 +1,7 @@
 {
-  "checked_at": "2026-12-08T17:36:34.605433-07:00",
-  "new_or_changed": [
-    {
-      "tuesday_date": "2026-12-15",
-      "movie": "The Hunger Games: Sunrise on the Reaping",
-      "time": "9:20 PM"
-    },
-    {
-      "tuesday_date": "2026-12-15",
-      "movie": "Zero A.D.: The Birth of Christ",
-      "time": "3:40 PM"
-    },
-    {
-      "tuesday_date": "2026-12-15",
-      "movie": "Zero A.D.: The Birth of Christ",
-      "time": "6:30 PM"
-    }
-  ],
-  "removed": [
-    {
-      "tuesday_date": "2026-12-08",
-      "movie": "The Hunger Games: Sunrise on the Reaping",
-      "time": "3:10 PM"
-    },
-    {
-      "tuesday_date": "2026-12-08",
-      "movie": "Violent Night 2",
-      "time": "4:10 PM"
-    }
-  ],
+  "checked_at": "2026-12-09T21:58:43.984934-07:00",
+  "new_or_changed": [],
+  "removed": [],
   "renamed": [],
   "now_on_sale": [],
   "no_longer_on_sale": []
