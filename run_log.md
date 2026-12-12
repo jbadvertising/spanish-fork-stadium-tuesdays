@@ -306,3 +306,6 @@
 2026-12-11T00:05:24.967416-07:00 | posters | corrected You Can See Everything
 2026-12-11T00:05:25.054042-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-11T00:05:25.054109-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-12T00:03:28.699678-07:00 | posters | corrected Focker In-Law
+2026-12-12T00:03:29.170412-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-12T00:03:29.170469-07:00 | gist | skipped on GitHub Actions (board reads repo file)
