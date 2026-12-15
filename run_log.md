@@ -313,3 +313,8 @@
 2026-12-12T22:36:41.441180-07:00 | gist | skipped on GitHub Actions (board reads repo file)
 2026-12-13T21:58:12.658154-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-13T21:58:12.658194-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-15T04:20:10.512222-07:00 | posters | corrected Avengers: Doomsday
+2026-12-15T04:20:10.772614-07:00 | posters | corrected Dune: Part Three
+2026-12-15T04:20:10.825809-07:00 | posters | corrected Dune: Part Three Insider Screenings
+2026-12-15T04:20:11.891350-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-15T04:20:11.891398-07:00 | gist | skipped on GitHub Actions (board reads repo file)
