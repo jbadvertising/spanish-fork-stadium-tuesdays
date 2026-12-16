@@ -323,3 +323,7 @@
 2026-12-15T23:58:53.154200-07:00 | ntfy | sent (HTTP 200)
 2026-12-15T23:58:53.154759-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -5 ~0 vs notified | errors=0
 2026-12-15T23:58:53.154786-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-16T15:10:36.173456-07:00 | posters | corrected Dune: Part Three
+2026-12-16T15:10:36.233297-07:00 | posters | corrected Ebenezer
+2026-12-16T15:10:37.142954-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-16T15:10:37.142997-07:00 | gist | skipped on GitHub Actions (board reads repo file)
