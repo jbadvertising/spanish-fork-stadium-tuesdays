@@ -318,3 +318,8 @@
 2026-12-15T04:20:10.825809-07:00 | posters | corrected Dune: Part Three Insider Screenings
 2026-12-15T04:20:11.891350-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-15T04:20:11.891398-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-15T23:58:52.864089-07:00 | posters | corrected Avengers: Doomsday
+2026-12-15T23:58:52.924285-07:00 | posters | corrected Dune: Part Three
+2026-12-15T23:58:53.154200-07:00 | ntfy | sent (HTTP 200)
+2026-12-15T23:58:53.154759-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -5 ~0 vs notified | errors=0
+2026-12-15T23:58:53.154786-07:00 | gist | skipped on GitHub Actions (board reads repo file)

@@ -1,7 +1,33 @@
 {
-  "checked_at": "2026-12-15T04:17:24.280148-07:00",
+  "checked_at": "2026-12-15T23:56:06.674969-07:00",
   "new_or_changed": [],
-  "removed": [],
+  "removed": [
+    {
+      "tuesday_date": "2026-12-15",
+      "movie": "Dune: Part Three Insider Screenings",
+      "time": "6:00 PM"
+    },
+    {
+      "tuesday_date": "2026-12-15",
+      "movie": "Dune: Part Three Insider Screenings",
+      "time": "9:35 PM"
+    },
+    {
+      "tuesday_date": "2026-12-15",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "time": "9:20 PM"
+    },
+    {
+      "tuesday_date": "2026-12-15",
+      "movie": "Zero A.D.: The Birth of Christ",
+      "time": "3:40 PM"
+    },
+    {
+      "tuesday_date": "2026-12-15",
+      "movie": "Zero A.D.: The Birth of Christ",
+      "time": "6:30 PM"
+    }
+  ],
   "renamed": [],
   "now_on_sale": [],
   "no_longer_on_sale": []
