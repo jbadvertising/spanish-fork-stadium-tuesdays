@@ -327,3 +327,8 @@
 2026-12-16T15:10:36.233297-07:00 | posters | corrected Ebenezer
 2026-12-16T15:10:37.142954-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-16T15:10:37.142997-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-17T11:56:58.902614-07:00 | posters | corrected Dune: Part Three
+2026-12-17T11:56:58.941625-07:00 | posters | corrected Ebenezer
+2026-12-17T11:56:59.360338-07:00 | posters | corrected Violent Night 2
+2026-12-17T11:56:59.477872-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-17T11:56:59.477940-07:00 | gist | skipped on GitHub Actions (board reads repo file)
