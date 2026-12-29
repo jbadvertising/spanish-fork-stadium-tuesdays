@@ -359,3 +359,8 @@
 2026-12-28T16:45:51.862347-07:00 | posters | corrected You Can See Everything
 2026-12-28T16:45:51.865175-07:00 | ok | 12 Tuesdays | 61 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-28T16:45:51.865212-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-29T14:10:28.400640-07:00 | posters | corrected Avengers: Doomsday
+2026-12-29T14:10:28.705087-07:00 | posters | backfilled Jumanji: Open World
+2026-12-29T14:10:29.179814-07:00 | ntfy | sent (HTTP 200)
+2026-12-29T14:10:29.180671-07:00 | ok | 13 Tuesdays | 66 showtimes | +5 -0 ~0 vs notified | errors=0
+2026-12-29T14:10:29.180711-07:00 | gist | skipped on GitHub Actions (board reads repo file)
