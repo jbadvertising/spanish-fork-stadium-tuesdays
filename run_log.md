@@ -364,3 +364,6 @@
 2026-12-29T14:10:29.179814-07:00 | ntfy | sent (HTTP 200)
 2026-12-29T14:10:29.180671-07:00 | ok | 13 Tuesdays | 66 showtimes | +5 -0 ~0 vs notified | errors=0
 2026-12-29T14:10:29.180711-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2026-12-30T16:47:08.434597-07:00 | posters | corrected Focker In-Law
+2026-12-30T16:47:09.256779-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
+2026-12-30T16:47:09.256837-07:00 | gist | skipped on GitHub Actions (board reads repo file)
