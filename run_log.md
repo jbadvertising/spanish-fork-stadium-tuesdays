@@ -369,3 +369,6 @@
 2026-12-30T16:47:09.256837-07:00 | gist | skipped on GitHub Actions (board reads repo file)
 2026-12-31T13:53:16.167192-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
 2026-12-31T13:53:16.167246-07:00 | gist | skipped on GitHub Actions (board reads repo file)
+2027-01-01T14:16:56.284081-07:00 | posters | corrected Avengers: Doomsday
+2027-01-01T14:16:58.026103-07:00 | ok | 13 Tuesdays | 66 showtimes | +0 -0 ~0 vs notified | errors=0
+2027-01-01T14:16:58.026144-07:00 | gist | skipped on GitHub Actions (board reads repo file)
